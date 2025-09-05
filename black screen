@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Überraschung 😄</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: black;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-size: 2em;
+    }
+  </style>
+  <script>
+    setTimeout(() => {
+      document.body.style.backgroundColor = "white";
+      document.body.style.color = "black";
+      document.body.innerHTML = "Haha, gotcha! 😄";
+    }, 3000); // 30 Sekunden
+  </script>
+</head>
+<body>
+  Bildschirm wird schwarz...
